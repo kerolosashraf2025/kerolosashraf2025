@@ -1,16 +1,78 @@
-## Hi there 👋
+## 👋 Hi, I'm Kerolos Ashraf
 
-<!--
-**kerolosashraf2025/kerolosashraf2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Junior DevOps Engineer with hands-on experience in CI/CD pipelines, AWS cloud infrastructure, and Kubernetes-based container orchestration.  
+Passionate about cloud automation, Infrastructure as Code, and building scalable, secure systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- **Cloud Platforms:** AWS (EC2, VPC, IAM, S3, EKS)
+- **Containers & Orchestration:** Docker, Kubernetes, Red Hat OpenShift
+- **CI/CD:** Jenkins, GitLab CI/CD, Git
+- **Infrastructure as Code & Automation:** Terraform, Ansible, Python
+- **Operating Systems:** Linux (RHEL)
+- **Monitoring:** Prometheus, Grafana
+
+---
+
+### 💼 Professional Experience
+
+**DevOps Engineer – Intern**  
+*Digital Egypt Youth – CIT Career Launch Initiative (NTI)*  
+- Built and maintained CI/CD pipelines using Jenkins and GitLab CI/CD.
+- Provisioned and managed AWS infrastructure (VPC, EC2, S3) using Terraform.
+- Deployed and managed containerized applications using Docker and Kubernetes.
+- Worked extensively with Red Hat OpenShift: deploying apps, managing pods, services, and routes.
+- Practiced application scaling, rollouts, and basic troubleshooting in OpenShift environments.
+
+**Network Security Engineer – Intern**  
+*Systel Telecom (Motorola), Smart Village – Egypt*  
+- Configured and secured multi-subnet networks.
+- Conducted vulnerability assessments and ethical hacking simulations.
+- Implemented encryption and hashing security solutions.
+
+---
+
+### 📂 Projects
+
+**AWS Cloud Architecture, Automation & Serverless Project**
+- Designed secure AWS networking with VPC Peering and VPC Gateway Endpoints.
+- Hosted a static CV website on Amazon S3 with CloudFront and custom error pages.
+- Built event-driven automation using AWS Lambda, SNS, and EventBridge.
+- Automated EC2 provisioning, scheduling, and database backups to Amazon S3.
+- Implemented monitoring and Auto Scaling triggers using Amazon CloudWatch.
+
+**End-to-End Monitoring & Alerting System (Prometheus & Grafana)**
+- Built centralized monitoring using Prometheus and Node Exporter.
+- Designed Grafana dashboards for CPU, memory, disk, and network metrics.
+- Implemented alerting with Prometheus rules and Alertmanager.
+- Containerized the full monitoring stack using Docker/Podman.
+
+---
+
+### 🎓 Education
+**Bachelor of Communication & Electronics Engineering**  
+Zagazig Higher Institute of Engineering and Technology – 2024
+
+---
+
+### 📜 Certifications
+- Red Hat OpenShift Administration – Red Hat Academy
+- Red Hat Enterprise Linux Automation with Ansible – Red Hat Academy
+- AWS Academy Graduate – Cloud Foundations
+- Red Hat System Administration I & II
+- HCIA-Security – NTI / Huawei
+- CCNA V7 – NTI
+
+---
+
+### 🌍 Languages
+- Arabic: Native
+- English: Upper-Intermediate
+
+---
+
+### 📫 Contact
+- 📧 Email: kerolosashraf2025@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/kerolosashraf2001/
+- 💻 GitHub: https://github.com/kerolosashraf2025
