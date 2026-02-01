@@ -1,17 +1,22 @@
 ## 👋 Hi, I'm Kerolos Ashraf
 
-🚀 Junior DevOps Engineer with hands-on experience in CI/CD pipelines, AWS cloud infrastructure, and Kubernetes-based container orchestration.  
-Passionate about cloud automation, Infrastructure as Code, and building scalable, secure systems.
+🚀 Junior DevOps Engineer with practical experience in CI/CD automation, AWS cloud infrastructure, Kubernetes, and containerized application deployment. Skilled in Infrastructure as Code (IaC) using Terraform and Ansible, automation pipelines using Jenkins and Azure DevOps, and Linux administration. Passionate about delivering scalable, secure, and automated cloud-native solutions. Experience with monitoring, troubleshooting, and maintaining reliable Linux-based systems in cloud environments.
 
 ---
 
 ### 🛠️ Technical Skills
-- **Cloud Platforms:** AWS (EC2, VPC, IAM, S3, EKS)
-- **Containers & Orchestration:** Docker, Kubernetes, Red Hat OpenShift
-- **CI/CD:** Jenkins, GitLab CI/CD, Git
-- **Infrastructure as Code & Automation:** Terraform, Ansible, Python
-- **Operating Systems:** Linux (RHEL)
-- **Monitoring:** Prometheus, Grafana
+
+Cloud Platforms: AWS (EC2, VPC, IAM, S3, Lambda, SNS, EventBridge, CloudWatch)
+
+Containerization & Orchestration: Docker, Kubernetes, Red Hat OpenShift
+
+CI/CD: Jenkins, Azure DevOps Pipelines, Git
+
+IaC & Automation: Terraform, Ansible, Python
+
+Monitoring & Observability: Prometheus, Grafana, CloudWatch
+
+Operating Systems: Linux (RHEL)
 
 ---
 
